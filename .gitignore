@@ -1,0 +1,10 @@
+POTCAR
+OUTCAR
+WAVECAR
+CHGCAR
+vasprun.xml
+*.npz
+resultados/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
